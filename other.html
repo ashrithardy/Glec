@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Room Search Filter with Cards</title>
+    <style>
+       body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+        .search-container {
+            position: relative;
+            margin-bottom: 20px;
+        }
+        .search-icon {
+            position: absolute;
+            top: 50%;
+            left: 10px;
+            transform: translateY(-50%);
+            font-size: 20px;
+            color: #ccc;
+        }
+        #searchInput {
+            padding: 10px 10px 10px 40px; /* Padding to accommodate the search icon */
+            width: 100%;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+        .card {
+            background-color: #f0f0f0;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            margin-bottom: 20px;
+            padding: 20px;
+            color: #44507D;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+        .card h2 {
+            margin: 0 0 10px;
+        }
+        .card p {
+            margin: 0;
+        }
+        .head {
+            color: #44507D;
+        }
+        
+    </style>
+</head>
+<body>
+    <h1 class="head">Others</h1>
+    <div class="search-container">
+        <span class="search-icon"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-search" viewBox="0 0 16 16">
+            <path d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001q.044.06.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1 1 0 0 0-.115-.1zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0"/>
+          </svg></span> <!-- Unicode character for search icon -->
+        <input type="text" id="searchInput" placeholder="Search for room number, floor, room name, or block...">
+    </div>
+
+    <div id="cardContainer">
+        <div class="card">
+            <h2>1301</h2>
+            <p>Floor: 3</p>
+            <p>Room:Seminar Hall</p>
+            <p>Block: 1</p>
+        </div>
+        <div class="card">
+            <h2>2003</h2>
+            <p>Floor: 0</p>
+            <p>Room:Canteen</p>
+            <p>Block: 2</p>
+        </div>
+        <div class="card">
+            <h2>2007</h2>
+            <p>Floor: 0</p>
+            <p>Room:Sick room</p>
+            <p>Block: 2</p>
+        </div>
+        <div class="card">
+            <h2>1203</h2>
+            <p>Floor: 2</p>
+            <p>Room:Library</p>
+            <p>Block: 1</p>
+        </div>
+        
+        
+    </div>
+
+    <script>
+        document.getElementById('searchInput').addEventListener('keyup', function() {
+            let filter = this.value.toLowerCase();
+            let cards = document.querySelectorAll('.card');
+
+            cards.forEach(function(card) {
+                let roomNumber = card.querySelector('h2').textContent.toLowerCase();
+                let floor = card.querySelector('p:nth-child(2)').textContent.toLowerCase();
+                let roomName = card.querySelector('p:nth-child(3)').textContent.toLowerCase();
+                let block = card.querySelector('p:nth-child(4)').textContent.toLowerCase();
+
+                if (roomNumber.includes(filter) || floor.includes(filter) || roomName.includes(filter) || block.includes(filter)) {
+                    card.style.display = '';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+        });
+    </script>
+</body>
+</html>

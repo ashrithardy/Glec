@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gokaraju Lailavathi Engineering College</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Bree Serif:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Segoe Print:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        .card1 {
+            background-color: #f0f0f0;
+            color: #44507D;
+            border-radius: 5px;
+            border-width: 0px;
+            font-size:20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 5px;
+            height: 110px;
+            width: 75%;
+        }
+        .m {
+            margin-bottom: 30px;
+            margin-left: 15%;
+        }
+        .ic {
+            height: 35px;
+            width: 35px;
+            margin-left: 80px;
+        }
+        
+    </style>
+</head>
+<body>
+    <div id="section2">
+        <div class="container">
+           <div class="row">
+            <div class="col-12">
+             <div class="d-flex flex-column justify-content-center">
+                <div class="d-flex flex-row justify-content-center">
+                    <img src="https://i.postimg.cc/8cDZTGPR/Screenshot-2024-11-10-224347.png"/>
+                </div>
+                    
+                <div class="d-flex flex-row card1 m" onclick="showSection('section3')">
+                  <div>
+                    <a href="admin.html"><p>Administrative <br/>Department</p></a>
+                  </div>
+                  <div>
+                    <svg class="ic" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-people-fill" viewBox="0 0 16 16">
+                    <path d="M7 14s-1 0-1-1 1-4 5-4 5 3 5 4-1 1-1 1z"/>
+                    <path d="M11 8a3 3 0 1 0 0-6 3 3 0 0 0 0 6z"/>
+                    <path d="M6.216 14A2.238 2.238 0 0 1 5 13c0-1.355.68-2.75 1.936-3.72A6.29 6.29 0 0 0 5 9c-4 0-5 3-5 4s1 1 1 1h10.216z"/>
+                    <path d="M4.5 8a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z"/>
+                    </svg>
+                  </div>
+                </div>
+                <div class="d-flex flex-row card1 m">
+                  <div>
+                    <a href="class.html"><p>Classrooms</p></a>
+                  </div>
+                  <div>
+                    
+                    <svg class="ic" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-easel" viewBox="0 0 16 16">
+                    <path d="M8 0a.5.5 0 0 1 .473.337L9.046 2H14a1 1 0 0 1 1 1v7a1 1 0 0 1-1 1h-1.85l1.323 3.837a.5.5 0 1 1-.946.326L11.092 11H8.5v3a.5.5 0 0 1-1 0v-3H4.908l-1.435 4.163a.5.5 0 1 1-.946-.326L3.85 11H2a1 1 0 0 1-1-1V3a1 1 0 0 1 1-1h4.954L7.527.337A.5.5 0 0 1 8 0M2 3v7h12V3z"/>
+                    </svg>
+                  </div>
+                </div>
+                <div class="d-flex flex-row card1 m">
+                  <div>
+                      <a href="lab.html"><p>Laboratories</p></a>
+                  </div>
+                  <div>
+                      <svg class="ic" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-person-workspace" viewBox="0 0 16 16">
+                      <path d="M4 16s-1 0-1-1 1-4 5-4 5 3 5 4-1 1-1 1zm4-5.95a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5"/>
+                      <path d="M2 1a2 2 0 0 0-2 2v9.5A1.5 1.5 0 0 0 1.5 14h.653a5.4 5.4 0 0 1 1.066-2H1V3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v9h-2.219c.554.654.89 1.373 1.066 2h.653a1.5 1.5 0 0 0 1.5-1.5V3a2 2 0 0 0-2-2z"/>
+                      </svg>
+                   </div>
+                 </div>
+                <div>
+                    <a href="other.html"><p class="card1 m">Others</p></a>
+                </div>
+             </div>
+            </div>
+           </div> 
+        </div>
+        </div>
+        
+           
+           
+        
+        
+        <script>
+        function showSection(sectionId) { 
+            // Hide all sections 
+            const sections = document.querySelectorAll('.section');
+            sections.forEach(section => section.style.display = 'none'); 
+            // Display the selected section 
+            document.getElementById(sectionId).style.display = 'block';
+          }
+        </script>
+    </body>
+</html>
