@@ -54,7 +54,7 @@
         <span class="search-icon"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-search" viewBox="0 0 16 16">
             <path d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001q.044.06.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1 1 0 0 0-.115-.1zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0"/>
           </svg></span> <!-- Unicode character for search icon -->
-        <input type="text" id="searchInput" placeholder="Search for room number, floor, room name, or block...">
+        <input type="text" id="searchInput" placeholder="Room number,floor,room name, or block...">
     </div>
 
     <div id="cardContainer">
@@ -138,16 +138,16 @@
         <div class="card">
             <h2>2105</h2>
             <p>Floor: 1</p>
-            <p>Room:CSE-F</p>
+            <p>Room:CS</p>
             <p>Block: 2</p>
-            <p>Year: 3</p>
+            <p>Year: 2</p>
         </div>
         <div class="card">
             <h2>2106</h2>
             <p>Floor: 1</p>
             <p>Room:CSE-E</p>
             <p>Block: 2</p>
-            <p>Year: 3</p>
+            <p>Year: 2</p>
         </div>
         
         <div class="card">
@@ -155,14 +155,14 @@
             <p>Floor: 1</p>
             <p>Room:CSE-D</p>
             <p>Block: 2</p>
-            <p>Year: 3</p>
+            <p>Year: 2</p>
         </div>
         <div class="card">
             <h2>2108</h2>
             <p>Floor: 1</p>
             <p>Room:CSE-C</p>
-            <p>Block: 1</p>
-            <p>Year: 3</p>
+            <p>Block: 2</p>
+            <p>Year: 2</p>
         </div>
         <div class="card">
             <h2>2109</h2>
@@ -173,29 +173,29 @@
         </div>
         <div class="card">
             <h2>2204</h2>
-            <p>Floor: 1</p>
+            <p>Floor: 2</p>
             <p>Room:CSE-A</p>
             <p>Block: 2</p>
-            <p>Year: 4</p>
+            <p>Year: 3</p>
         </div>
         <div class="card">
             <h2>2205</h2>
-            <p>Floor: 1</p>
+            <p>Floor: 2</p>
             <p>Room:CSE-B</p>
             <p>Block: 2</p>
-            <p>Year: 4</p>
+            <p>Year: 3</p>
         </div>
         <div class="card">
             <h2>2206</h2>
-            <p>Floor: 1</p>
+            <p>Floor: 2</p>
             <p>Room:CSE-C</p>
             <p>Block: 2</p>
-            <p>Year: 4</p>
+            <p>Year: 3</p>
         </div>
         <div class="card">
             <h2>2303</h2>
-            <p>Floor: 1</p>
-            <p>Room:CSE-A</p>
+            <p>Floor: 3</p>
+            <p>Room:IT-B</p>
             <p>Block: 2</p>
             <p>Year: 4</p>
         </div>
@@ -206,7 +206,14 @@
             <p>Block: 2</p>
             <p>Year: 4</p>
         </div>
-        
+        <div class="card">
+            <h2>2306</h2>
+            <p>Floor: 3</p>
+            <p>Room:CSE-B</p>
+            <p>Block: 2</p>
+            <p>Year: 4</p>
+        </div>
+
         
     </div>
 
@@ -220,8 +227,9 @@
                 let floor = card.querySelector('p:nth-child(2)').textContent.toLowerCase();
                 let roomName = card.querySelector('p:nth-child(3)').textContent.toLowerCase();
                 let block = card.querySelector('p:nth-child(4)').textContent.toLowerCase();
+                let year = card.querySelector('p:nth-child(5)').textContent.toLowerCase();
 
-                if (roomNumber.includes(filter) || floor.includes(filter) || roomName.includes(filter) || block.includes(filter)) {
+                if (roomNumber.includes(filter) || floor.includes(filter) || roomName.includes(filter) || block.includes(filter) || year.includes(filter)) {
                     card.style.display = '';
                 } else {
                     card.style.display = 'none';
